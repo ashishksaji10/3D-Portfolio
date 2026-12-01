@@ -4,22 +4,18 @@ import { useInView } from "../hooks/useInView";
 export function Frameworks() {
     const [containerRef, inView] = useInView({ rootMargin: "200px" });
     const skills = [
-        "auth0",
-        "blazor",
-        "cplusplus",
-        "csharp",
-        "css3",
-        "dotnet",
-        "dotnetcore",
-        "git",
-        "html5",
         "javascript",
-        "microsoft",
         "react",
-        "sqlite",
+        "html5",
+        "css3",
         "tailwindcss",
         "vitejs",
-        "wordpress",
+        "git",
+        "github",
+        "visualstudiocode",
+        "stripe",
+        "auth0",
+        "threejs",
       ];
     return (
         <div ref={containerRef} className="relative flex h-[15rem] w-full flex-col items-center justify-center">

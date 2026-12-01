@@ -226,53 +226,50 @@ export const myProjects = [
   export const mySocials = [
     {
       name: "WhatsApp",
-      href: "",
+      href: "https://wa.me/919656267570",
       icon: "/assets/socials/whatsApp.svg",
     },
     {
-      name: "Linkedin",
-      href: "https://www.linkedin.com/in/ali-sanati/",
+      name: "LinkedIn",
+      href: "https://www.linkedin.com/in/ashishksaji",
       icon: "/assets/socials/linkedIn.svg",
     },
     {
-      name: "Instagram",
-      href: "https://www.instagram.com/ali.sanatidev/reels/",
-      icon: "/assets/socials/instagram.svg",
+      name: "GitHub",
+      href: "https://github.com/ashishksaji10",
+      icon: "/assets/logos/github.svg",
     },
   ];
   
   export const experiences = [
     {
-      title: "Software Developer",
-      job: "Security & Defense Projects",
-      date: "2021-2023",
+      title: "Web Developer",
+      job: "Comstream Technology • Kottayam",
+      date: "04/2026 - 09/2026",
       contents: [
-        "Enhanced application security and developed new features, adhering to standards set by the Passive Defense Organization and National Cyberspace Center.",
-        "Designed and implemented intuitive map interfaces using MapsUI, enhancing user experience and enabling seamless interactive map integration.",
-        "Developed applications for industrial automation, leveraging C++ and the Fatek API for PLC communication.",
-        "Enhanced responsiveness and usability of applications using Windows Forms and WPF frameworks.",
-        "Executed XML to SVG conversions using X-DOM, ensuring dynamic and efficient data visualization.",
+        "Built and maintained scalable Progressive Web Applications using React.js, Node.js, Express.js, and MongoDB.",
+        "Developed and integrated REST APIs, Google OAuth authentication, real-time features using Socket.IO, and payment integrations.",
+        "Improved application performance through Redis caching, database optimization, and efficient API design.",
+        "Debugged production issues, identified application bugs, and implemented fixes to improve application reliability.",
+        "Collaborated with the development team to build responsive, user-friendly web applications while following Git-based workflows, code reviews, and Agile practices.",
       ],
     },
     {
-      title: "Back-End Developer",
-      job: "Car Manufacture",
-      date: "2023-2024",
+      title: "MERN Stack Bootcamp",
+      job: "Participant • Kochi, India",
+      date: "2024 - 2025",
       contents: [
-        "Engineered systems for large-scale data ingestion and analysis, ensuring efficient data processing and storage.",
-        "Developed back-end systems enabling vehicle-to-cloud communication for telemetry, diagnostics, and remote control:",
-        "✅ Implemented secure APIs, following ISO 26262 automotive safety standards.",
-        "✅ Ensured data privacy for customers and partners through industry-compliant protocols.",
-        "✅ Delivered remote features like over-the-air updates, real-time tracking, and remote start capabilities.",
+        "Completed intensive full-stack training focused on Node.js, Express.js, React.js, MongoDB, and related technologies.",
+        "Built and deployed full-stack projects including Zenox Hub (clothing e-commerce platform with Razorpay API, MongoDB Atlas, AWS, and Nginx).",
+        "Projects reviewed by industry professionals with feedback focused on clean architecture and development best practices.",
       ],
     },
     {
-      title: "Freelance Developer",
-      job: "Self-Employed",
-      date: "2025-Present",
+      title: "Bachelor of Computer Applications",
+      job: "Girideepam Institute of Advanced Learning • Kottayam",
+      date: "2020 - 2023",
       contents: [
-        "Created a personal portfolio using Three.js, React, Vite, and WebAPI to showcase technical expertise.",
-        "Continuously enhancing technical skills and expanding expertise in modern web development and back-end technologies.",
+        "Completed undergraduate degree in Computer Applications with a strong foundation in programming, Data Structures & Algorithms, and database management.",
       ],
     },
   ];

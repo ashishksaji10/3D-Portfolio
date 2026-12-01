@@ -22,8 +22,9 @@ const About = () => {
                     <div className="z-10">
                         <p className="headtext">Hi, I'm Ashish K Saji</p>
                         <p className="subtext">
-                            Over the last 4years, I developed my frontend and backend dev
-                            skilled to deliver dynamic and software and web applications.
+                            Full Stack Developer experienced in building scalable web applications
+                            and PWAs using JavaScript, TypeScript, React.js, Next.js, Node.js,
+                            Express.js, and MongoDB.
                         </p>
                     </div>
                     <div className="absolute inset-x-0 pointer-events-none -bottom-4 h-1/2 sm:h-1/3 bg-gradient-to-t from-indigo" />
@@ -37,42 +38,42 @@ const About = () => {
                         </p>
                         <Card 
                             style={{ rotate: "75deg", top:"30%", left:"20%" }} 
-                            text="GRASP"
+                            text="MVC PATTERN"
                             containerRef={grid2Container}
                         />
                         <Card 
                             style={{ rotate: "-30deg", top:"60%", left:"45%" }}
-                            text="SOLID"
+                            text="REPOSITORY"
                             containerRef={grid2Container}
                         />
                         <Card 
                             style={{ rotate: "90deg", top:"30%", left:"70%" }}
-                            text="DESIGN PATTERN"
+                            text="REST APIs"
                             containerRef={grid2Container}
                         />
                         <Card 
                             style={{ rotate: "-45deg", top:"55%", left:"0%" }}
-                            text="DESIGN PRINCIPLE"
+                            text="REDIS CACHING"
                             containerRef={grid2Container}
                         />
                         <Card 
                             style={{ rotate: "20deg", top:"10%", left:"30%" }}
-                            text="SRP"
+                            text="DSA"
                             containerRef={grid2Container}
                         />
                         <Card 
                             style={{ rotate: "30deg", top:"70%", left:"70%" }}
-                            image="assets/logos/csharp-pink.png"
+                            image="assets/logos/react.svg"
                             containerRef={grid2Container}
                         />
                         <Card 
                             style={{ rotate: "-45deg", top:"70%", left:"25%" }}
-                            image="assets/logos/dotnet-pink.png"
+                            image="assets/logos/javascript.svg"
                             containerRef={grid2Container}
                         />
                         <Card 
                             style={{ rotate: "-45deg", top:"5%", left:"10%" }}
-                            image="assets/logos/blazor-pink.png"
+                            image="assets/logos/tailwindcss.svg"
                             containerRef={grid2Container}
                         />
                     </div>
@@ -81,9 +82,9 @@ const About = () => {
                 {/* Grid 3 */}
                 <div className="grid-black-color grid-3">
                     <div className="z-10 w-[50%]">
-                        <p className="headtext">Time Zone</p>
+                        <p className="headtext">Location</p>
                         <p className="subtext">
-                            I'm based in Kottayam, and Open to Remote works woldwide
+                            Based in Kochi, Kerala — open to remote and full-time roles worldwide.
                         </p>
                     </div>
                     <figure className="absolute left-[30%] top-[10%]">
@@ -105,8 +106,8 @@ const About = () => {
                     <div className="z-10 w-[50%]">
                         <p className="headtext">Tech Stack</p>
                         <p className="subtext">
-                            I specialize in a variety of languages, frameworks, and tools that
-                            allow me to build robust and scalable applications
+                            JavaScript, TypeScript, React.js, Next.js, Redux, Node.js, Express.js,
+                            MongoDB, PostgreSQL, Redis, Docker, and AWS.
                         </p>
                     </div>
                     <div className="absolute inset-y-0 md:inset-y-9 w-full h-full start-[50%] md:scale-125">

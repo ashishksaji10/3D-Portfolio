@@ -10,12 +10,12 @@ const Footer = () => {
       </div>
       <div className="flex gap-3">
         {mySocials.map((social, index) => (
-          <a href={social.href} key={index}>
+          <a href={social.href} target="_blank" rel="noreferrer" key={index}>
             <img src={social.icon} className="w-5 h-5" alt={social.name} />
           </a>
         ))}
       </div>
-      <p>© 2025 Ashish. All rights reserved.</p>
+      <p>© 2026 Ashish K Saji. All rights reserved.</p>
     </section>
   );
 };

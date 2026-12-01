@@ -23,6 +23,15 @@ function Navigation() {
                 Contact
             </a>
         </li>
+        <li className="nav-li">
+            <a
+              className="nav-link"
+              href="/Ashish_K_Saji_Resume.pdf"
+              download="Ashish_K_Saji_Resume.pdf"
+            >
+                Resume
+            </a>
+        </li>
     </ul>
 }
 

@@ -27,7 +27,7 @@ const HeroText = ({ paused = false }) => {
                     initial="hidden"
                     animate="visible"
                     transition={{ delay: 1.2 }}>
-                        A Devoloper <br /> Dedicated to Crafting
+                        A Full Stack Developer <br /> Dedicated to Crafting
                     </motion.p>
                     <motion.div
                      variants={variants}
@@ -47,6 +47,17 @@ const HeroText = ({ paused = false }) => {
                     transition={{ delay: 1.8 }}>
                         Web Solutions
                     </motion.p>
+                    <motion.a
+                    href="/Ashish_K_Saji_Resume.pdf"
+                    download="Ashish_K_Saji_Resume.pdf"
+                    variants={variants}
+                    initial="hidden"
+                    animate="visible"
+                    transition={{ delay: 2 }}
+                    className="mt-6 inline-flex items-center gap-2 px-6 py-3 text-sm font-light text-white rounded-full bg-primary border border-white/20 hover:bg-royal transition-colors cursor-pointer">
+                        Download Resume
+                        <img src="assets/arrow-up.svg" className="w-4 h-4 rotate-135" alt="" />
+                    </motion.a>
                 </div>
             </div>
             {/* Mobile View */}
@@ -87,6 +98,17 @@ const HeroText = ({ paused = false }) => {
                     transition={{ delay: 1.8 }}>
                         Web Application
                     </motion.p>
+                    <motion.a
+                    href="/Ashish_K_Saji_Resume.pdf"
+                    download="Ashish_K_Saji_Resume.pdf"
+                    variants={variants}
+                    initial="hidden"
+                    animate="visible"
+                    transition={{ delay: 2 }}
+                    className="mt-6 inline-flex items-center gap-2 px-6 py-3 text-sm font-light text-white rounded-full bg-primary border border-white/20 hover:bg-royal transition-colors cursor-pointer">
+                        Download Resume
+                        <img src="assets/arrow-up.svg" className="w-4 h-4 rotate-135" alt="" />
+                    </motion.a>
                 </div>
             </div>
         </div>
