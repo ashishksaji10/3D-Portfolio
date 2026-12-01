@@ -5,6 +5,7 @@ export function Marquee({
   className,
   reverse = false,
   pauseOnHover = false,
+  paused = false,
   children,
   vertical = false,
   repeat = 4,
@@ -26,6 +27,7 @@ export function Marquee({
             className={twMerge("flex shrink-0 justify-around [gap:var(--gap)]", 
                 vertical ? "animate-marquee-vertical flex-col" : "animate-marquee flex-row",
                 pauseOnHover && "group-hover:[animation-play-state:paused]",
+                paused && "[animation-play-state:paused]",
                 reverse && "[animation-direction:reverse]"
             )}
           >

@@ -1,7 +1,7 @@
 import { FlipWords } from "./FlipWords"
 import { motion } from "motion/react"
 
-const HeroText = () => {
+const HeroText = ({ paused = false }) => {
 
     const words = ["Secure", "Modern", "Scalable"];
     const variants = {
@@ -36,6 +36,7 @@ const HeroText = () => {
                      transition={{ delay: 1.5 }}>
                         <FlipWords 
                         words={["Secure", "Modern", "Scalable"]} 
+                        paused={paused}
                         className="font-black text-white text-8xl" />
                     </motion.div>
                     <motion.p 
@@ -75,6 +76,7 @@ const HeroText = () => {
                     transition={{ delay: 1.5 }}>
                         <FlipWords 
                         words={words} 
+                        paused={paused}
                         className="font-bold text-white text-7xl" />
                     </motion.div>
                     <motion.p 

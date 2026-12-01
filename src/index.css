@@ -52,7 +52,7 @@ body {
   font-family: "Funnel Display", sans-serif;
   color: white;
   scroll-behavior: smooth;
-  overflow-x: hidden;
+  overflow-x: clip;
 }
 
 .c-space {

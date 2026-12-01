@@ -7,18 +7,24 @@ import { easing } from "maath"
 import { Float } from "@react-three/drei"
 import { Suspense } from "react"
 import Loader from "../components/Loader"
+import { useInView } from "../hooks/useInView"
 
 
 const Hero = () => {
   const isMobile = useMediaQuery({ maxWidth: 853 });
+  const [heroRef, inView] = useInView({ rootMargin: "200px", initialInView: true });
   return (
-    <section id="home" className="flex items-start justify-center md:items-start md:justify-start min-h-screen overflow-hidden c-space">
-       <HeroText />
+    <section id="home" ref={heroRef} className="flex items-start justify-center md:items-start md:justify-start min-h-screen overflow-hidden c-space">
+       <HeroText paused={!inView} />
        <ParallaxBackground />
        <figure 
        className="absolute inset-0"
        style={{ width: "100vw", height: "100vh" }}>
-            <Canvas camera={{ position: [0, 1, 3] }}>
+            <Canvas
+              camera={{ position: [0, 1, 3] }}
+              dpr={[1, 1.5]}
+              frameloop={inView ? "always" : "never"}
+            >
               <Suspense fallback={<Loader />}>
                 <Float> 
                   <Astronaut 

@@ -1,6 +1,7 @@
 import {twMerge} from "tailwind-merge"
 import { Marquee } from "../components/marquee";
 import { reviews } from "../constants";
+import { useInView } from "../hooks/useInView";
 
 const firstRow = reviews.slice(0, reviews.length / 2);
 const secondRow = reviews.slice(reviews.length / 2);
@@ -32,16 +33,17 @@ const ReviewCard = ({
 };
 
 export function Testimonial() {
+  const [marqueeRef, inView] = useInView({ rootMargin: "200px" });
   return (
     <div className="items-start mt-25 md:mt-35 c-space">
         <h2 className="text-heading">Hear From My Clients</h2>
-        <div className="relative flex w-full flex-col items-center justify-center mt-12 overflow-hidden">
-        <Marquee pauseOnHover className="[--duration:20s]">
+        <div ref={marqueeRef} className="relative flex w-full flex-col items-center justify-center mt-12 overflow-hidden">
+        <Marquee pauseOnHover paused={!inView} className="[--duration:20s]">
             {firstRow.map((review) => (
             <ReviewCard key={review.username} {...review} />
             ))}
         </Marquee>
-        <Marquee reverse pauseOnHover className="[--duration:20s]">
+        <Marquee reverse pauseOnHover paused={!inView} className="[--duration:20s]">
             {secondRow.map((review) => (
             <ReviewCard key={review.username} {...review} />
             ))}

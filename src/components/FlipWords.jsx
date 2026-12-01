@@ -6,6 +6,7 @@ import { twMerge } from "tailwind-merge";
 export const FlipWords = ({
   words,
   duration = 3000,
+  paused = false,
   className
 }) => {
   const [currentWord, setCurrentWord] = useState(words[0]);
@@ -19,11 +20,13 @@ export const FlipWords = ({
   }, [currentWord, words]);
 
   useEffect(() => {
-    if (!isAnimating)
-      setTimeout(() => {
+    if (!isAnimating && !paused) {
+      const timer = setTimeout(() => {
         startAnimation();
       }, duration);
-  }, [isAnimating, duration, startAnimation]);
+      return () => clearTimeout(timer);
+    }
+  }, [isAnimating, paused, duration, startAnimation]);
 
   return (
     <AnimatePresence
